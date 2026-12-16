@@ -16,7 +16,7 @@ export function Navbar() {
         <Link href="/" className="flex items-center" onClick={() => setOpen(false)}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/logo.png"
+            src="/logo-naranja.svg"
             alt="Trattoria Giovanni"
             className="h-14 w-auto sm:h-16"
           />

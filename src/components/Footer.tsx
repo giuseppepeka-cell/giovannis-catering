@@ -3,16 +3,24 @@ import { nav, site } from "@/lib/content";
 
 export function Footer() {
   return (
-    <footer className="bg-forest-dark text-cream/80">
+    <footer
+      className="border-t-2 border-cream bg-[#0c4730] bg-cover bg-center text-cream/80"
+      style={{
+        backgroundImage:
+          "linear-gradient(rgba(4, 24, 15, 0.6), rgba(4, 24, 15, 0.6)), url('/footer-pattern.jpg')",
+      }}
+    >
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:grid-cols-2 md:grid-cols-3">
         {/* Brand */}
         <div>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/logo.png"
-            alt="Trattoria Giovanni"
-            className="h-20 w-auto"
-          />
+          <Link href="/" className="inline-block" aria-label="Ir al inicio">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/logo-amarillo.svg"
+              alt="Trattoria Giovanni"
+              className="h-20 w-auto"
+            />
+          </Link>
           <p className="mt-4 max-w-xs text-sm leading-relaxed">{site.tagline}</p>
           <p className="mt-3 text-xs italic text-gold-light">{site.heritage}</p>
         </div>
