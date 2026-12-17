@@ -189,7 +189,13 @@ export default function Home() {
       </Container>
 
       {/* ---------------- FEATURED PACKAGE ---------------- */}
-      <section className="bg-cream-deep">
+      <section
+        className="bg-cream-deep bg-cover bg-center"
+        style={{
+          backgroundImage:
+            "linear-gradient(rgba(250, 245, 236, 0.6), rgba(250, 245, 236, 0.6)), url('/cream-pattern.jpg')",
+        }}
+      >
         <Container className="py-20 sm:py-24">
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <div>
@@ -222,13 +228,13 @@ export default function Home() {
                 </a>
                 <Link
                   href="/paquetes"
-                  className="inline-flex items-center rounded-full border border-forest/30 px-7 py-3.5 text-sm font-semibold text-forest transition-colors hover:bg-forest/5"
+                  className="inline-flex items-center rounded-full border border-forest/30 bg-cream px-7 py-3.5 text-sm font-semibold text-forest shadow-sm transition-colors hover:bg-cream-deep"
                 >
                   Más paquetes
                 </Link>
               </div>
             </div>
-            <ul className="grid gap-3 rounded-2xl border border-gold/30 bg-white/70 p-8">
+            <ul className="grid gap-3 rounded-2xl border border-gold/30 bg-cream p-8 shadow-sm">
               {featuredPackage.includes.map((item) => (
                 <li key={item} className="flex items-center gap-3">
                   <span className="text-terracotta" aria-hidden="true">
